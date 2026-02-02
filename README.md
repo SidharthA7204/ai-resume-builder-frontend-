@@ -1,16 +1,62 @@
-# React + Vite
+🧠 AI Resume Builder
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Create, edit, and download professional resumes with AI-powered assistance.
+This platform helps users build ATS-friendly, job-specific resumes using modern AI, automation, and machine learning techniques.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+✨ AI-Powered Resume Creation tailored to job descriptions
 
-## React Compiler
+📝 Create & Edit Resumes with a clean and intuitive interface
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+📊 Resume Scoring & Optimization using ML and semantic similarity
 
-## Expanding the ESLint configuration
+🤖 LLM-Based Suggestions for improving resume content
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+📄 Download Professional Resumes in ATS-friendly format
+
+🔐 Secure Authentication & APIs
+
+🛠️ Tech Stack
+
+Frontend: React.js, HTML, CSS, JavaScript
+
+Backend: Node.js, Express.js
+
+AI / ML: Python, LLMs, NLP
+
+Database: MongoDB
+
+Deployment: Cloud (AWS / Vercel / Render)
+
+🧠 AI Capabilities
+
+Resume–Job Description matching
+
+Keyword optimization for ATS systems
+
+Embeddings-based similarity scoring
+
+Intelligent resume improvement using LLMs
+
+Automated resume enhancement workflows
+
+🌐 Live Demo & Repositories
+
+🔗 Live Demo: https://ai-resume-builder-frontend-v2.vercel.app/
+
+🔗 Frontend Repository: https://github.com/SidharthA7204/ai-resume-builder-frontend-v2/
+
+🔗 Backend Repository: https://github.com/SidharthA7204/ai-resume-builder-backend
+
+(Replace with your actual backend repo link)
+
+🎯 Use Cases
+
+Students & Freshers
+
+Job Seekers
+
+AI & Automation Enthusiasts
+
+Resume Optimization for ATS Systems
